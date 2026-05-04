@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yap Bot — AI project manager for Discord. Turn conversations into action." />
+  <title>Yap Bot — AI Project Manager for Discord</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">YAP BOT</a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+    <a class="btn btn--sm btn--outline nav-cta" href="#" data-invite>Add to Discord</a>
+    <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a class="btn btn--outline" href="#" data-invite>Add to Discord</a>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg">
+        <div class="hero__shape hero__shape--1"></div>
+        <div class="hero__shape hero__shape--2"></div>
+        <div class="hero__stripe"></div>
+      </div>
+      <div class="container hero__inner">
+        <p class="hero__tag reveal" data-reveal>NO CHAOS. JUST CLARITY.</p>
+        <h1 class="hero__title reveal" data-reveal>
+          <span class="hero__title-line">TURN CONVERSATIONS</span>
+          <span class="hero__title-line hero__title-line--accent">INTO ACTION</span>
+        </h1>
+        <p class="hero__sub reveal" data-reveal>AI-powered project manager for Discord teams</p>
+        <div class="hero__cta reveal" data-reveal>
+          <a class="btn btn--primary" href="#" data-invite>Add Yap Bot to Discord</a>
+          <a class="btn btn--ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="container">
+        <p class="statement__text reveal" data-reveal>TURN CHAT INTO ACTION</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title reveal" data-reveal>What it does</h2>
+        <div class="feature-grid">
+          <article class="feature-card reveal" data-reveal>
+            <span class="feature-card__num">01</span>
+            <h3 class="feature-card__title">Smart Task Extraction</h3>
+            <p class="feature-card__desc">Pulls commitments and todos from messy threads—automatically.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <span class="feature-card__num">02</span>
+            <h3 class="feature-card__title">Graph Memory</h3>
+            <p class="feature-card__desc">Neo4j-backed context. Your team’s knowledge, linked—not lost.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <span class="feature-card__num">03</span>
+            <h3 class="feature-card__title">Instant Queries</h3>
+            <p class="feature-card__desc">Ask what’s blocked, what’s due, who owns what—in plain language.</p>
+          </article>
+          <article class="feature-card reveal" data-reveal>
+            <span class="feature-card__num">04</span>
+            <h3 class="feature-card__title">Personalized Summaries</h3>
+            <p class="feature-card__desc">Catch up in seconds. Tailored digests for how your squad actually works.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <h2 class="section-title reveal" data-reveal>How it works</h2>
+        <div class="flow reveal" data-reveal>
+          <div class="flow__step">
+            <span class="flow__icon" aria-hidden="true">◇</span>
+            <span class="flow__label">Discord conversations</span>
+          </div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step">
+            <span class="flow__icon" aria-hidden="true">◇</span>
+            <span class="flow__label">AI extraction</span>
+          </div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step">
+            <span class="flow__icon" aria-hidden="true">◇</span>
+            <span class="flow__label">Graph memory</span>
+          </div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step">
+            <span class="flow__icon" aria-hidden="true">◇</span>
+            <span class="flow__label">Smart answers</span>
+          </div>
+        </div>
+        <div class="how__cta reveal" data-reveal>
+          <a class="btn btn--primary" href="#" data-invite>Invite Bot</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__brand">Yap Bot</span>
+      <nav class="site-footer__links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
